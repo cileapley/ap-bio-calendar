@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30 16:12",
+  "generated": "2026-12-03 10:28",
   "source": "calendar.yaml",
   "course": {
     "title": "AP Biology",
@@ -133,14 +133,14 @@
     "first_instructional_day": "2026-08-12",
     "last_instructional_day": "2027-05-27",
     "exam_date": "2027-05-03",
-    "content_periods": 128,
-    "lab_periods_scheduled": 20,
+    "content_periods": 129,
+    "lab_periods_scheduled": 19,
     "flex_periods": 1,
     "lab_periods_required": 40,
     "review_periods": 11,
     "conversion_factor": 0.83,
     "labs_additive": true,
-    "published_entries": 103
+    "published_entries": 104
   },
   "blocks": [
     {
@@ -974,7 +974,7 @@
           "title": "Two hits: when stopping fails",
           "kind": "topic",
           "skill": "6.E",
-          "notes": "A dice lab with pooled class data: each table is a patch of 20 cells, half start with one brake copy already crossed out, a cell divides out of control only when both copies are gone, and the class pools the first-tumor round and graphs both groups. Then one rule changes: an accelerator gene, where one hit is enough. Tumor suppressors and proto-oncogenes, loss of control and cancer. Assigned in AP Classroom: the Topic 4.6 questions, due Mon 12/7, and Progress Check 4, due before the test.",
+          "notes": "A dice lab with pooled class data: each table is a patch of 20 cells, half start with one brake copy already crossed out, a cell divides out of control only when both copies are gone, and the class pools the first-tumor round and graphs both groups. Then one rule changes: an accelerator gene, where one hit is enough. Tumor suppressors and proto-oncogenes, loss of control and cancer. Assigned in AP Classroom: the Unit 4 MCQs (Topics 4.1 to 4.6), due Mon 12/7, and Progress Check 4, due before the test.",
           "link": null,
           "periods": 1,
           "start": "2026-12-04",
@@ -984,11 +984,11 @@
           ]
         },
         {
-          "id": "4.3-TASTE",
-          "title": "Taste-receptor lab",
-          "kind": "lab",
-          "skill": "6.C",
-          "notes": "The tea lab: tasters rate six samples, swish a Gymnema tea for thirty seconds, predict which will change and mark the blocked step on a printed pathway, then taste again. Signal transduction returned to: reception, transduction, response, and a blocked step. A 47-minute Monday.",
+          "id": "4.EK2",
+          "title": "EK Quiz 2, then Unit 4 review",
+          "kind": "topic",
+          "skill": "1.A",
+          "notes": "EK Quiz 2 (4.4-4.6) at the bell, self-scored, then Unit 4 review with the study guide checklist and its practice questions. A 47-minute Monday.",
           "link": null,
           "periods": 1,
           "start": "2026-12-07",
@@ -1002,7 +1002,7 @@
           "title": "Unit 4 Review",
           "kind": "topic",
           "skill": "1.A",
-          "notes": "EK Quiz 2 (4.4-4.6) at the bell, self-scored, then a long practice FRQ across the whole unit: before each part the table agrees an answer on a mini-whiteboard, then the teacher works one board at the front. Progress Check 4 is take-home, due before the test.",
+          "notes": "A full Unit 4 review day: the study guide checklist and its practice questions, then a long practice FRQ across the whole unit: before each part the table agrees an answer on a mini-whiteboard, then the teacher works one board at the front. Progress Check 4 is take-home, due before the test.",
           "link": null,
           "periods": 1,
           "start": "2026-12-08",
@@ -1039,16 +1039,29 @@
       "entries": [
         {
           "id": null,
-          "title": "Semester 1 review, Units 0 to 4",
+          "title": "Semester 1 review: Units 0 and 1",
           "kind": "review",
           "skill": null,
-          "notes": "Review for the final exam.",
+          "notes": "Review for the final exam: Units 0 and 1.",
           "link": null,
-          "periods": 2,
+          "periods": 1,
           "start": "2026-12-11",
+          "end": "2026-12-11",
+          "dates": [
+            "2026-12-11"
+          ]
+        },
+        {
+          "id": null,
+          "title": "Semester 1 review: Units 2 and 3",
+          "kind": "review",
+          "skill": null,
+          "notes": "Review for the final exam: Units 2 and 3. A 47-minute Monday.",
+          "link": null,
+          "periods": 1,
+          "start": "2026-12-14",
           "end": "2026-12-14",
           "dates": [
-            "2026-12-11",
             "2026-12-14"
           ]
         },
