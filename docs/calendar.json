@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03 10:28",
+  "generated": "2026-12-04 08:49",
   "source": "calendar.yaml",
   "course": {
     "title": "AP Biology",
@@ -988,7 +988,7 @@
           "title": "EK Quiz 2, then Unit 4 review",
           "kind": "topic",
           "skill": "1.A",
-          "notes": "EK Quiz 2 (4.4-4.6) at the bell, self-scored, then Unit 4 review with the study guide checklist and its practice questions. A 47-minute Monday.",
+          "notes": "EK Quiz 2 (4.4-4.6) at the bell, self-scored, then the long practice FRQ begins: the routine and parts A and B. A 47-minute Monday.",
           "link": null,
           "periods": 1,
           "start": "2026-12-07",
@@ -1002,7 +1002,7 @@
           "title": "Unit 4 Review",
           "kind": "topic",
           "skill": "1.A",
-          "notes": "A full Unit 4 review day: the study guide checklist and its practice questions, then a long practice FRQ across the whole unit: before each part the table agrees an answer on a mini-whiteboard, then the teacher works one board at the front. Progress Check 4 is take-home, due before the test.",
+          "notes": "A full Unit 4 review day, in three parts: the long practice FRQ from Monday finishes (parts C and D; each part written alone, four parts agreed at the table on the verdict sheet, each checked against its guideline), then a short graph and math set, then the study guide checklist and its practice questions. Progress Check 4 is take-home, due before the test.",
           "link": null,
           "periods": 1,
           "start": "2026-12-08",
