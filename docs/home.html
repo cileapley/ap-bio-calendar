@@ -254,7 +254,7 @@
       var mo = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"][dt.getMonth()];
       var text = t.title + " — " + wd + ", " + mo + " " + dt.getDate();
 
-      // A two-day test reads as its parts: the review day's quiz, then MCQ, then FRQ.
+      // A two-day test reads as its parts: the review day's EK quiz when it has one, then the two test days.
       var unit = String(t.id || "").split(".")[0];
       var parts = [];
       function day(s) {
@@ -264,11 +264,17 @@
       if ((t.dates || []).length === 2) {
         entries.forEach(function (e) {
           if (e.id === unit + ".REVIEW" && e.start && e.start >= today) {
-            var m = /quiz (\d+)/i.exec(e.notes || "");
-            parts.push("EK Quiz" + (m ? " " + m[1] : "") + " " + day(e.start));
+            // Only a review day whose notes give it an EK quiz; a sentence about a quiz preview is not one.
+            var said = (e.notes || "").replace(/[^.]*preview[^.]*\.?/gi, "");
+            var m = /(?:EK|essential knowledge) quiz(?: (\d+))?/i.exec(said);
+            if (m) { parts.push("EK Quiz" + (m[1] ? " " + m[1] : "") + " " + day(e.start)); }
           }
         });
-        ["MCQ", "FRQ"].forEach(function (name, i) {
+        // The day order is the test's own notes: "free response on day one" puts FRQ first.
+        var notes = (t.notes || "").toLowerCase();
+        var frq = notes.indexOf("free response"), mcq = notes.indexOf("multiple choice");
+        var order = (frq !== -1 && (mcq === -1 || frq < mcq)) ? ["FRQ", "MCQ"] : ["MCQ", "FRQ"];
+        order.forEach(function (name, i) {
           if (t.dates[i] >= today) { parts.push(name + " " + day(t.dates[i])); }
         });
         text = "Unit " + unit + ": " + parts.join(", ");
