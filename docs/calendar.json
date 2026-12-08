@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04 08:49",
+  "generated": "2026-12-08 08:33",
   "source": "calendar.yaml",
   "course": {
     "title": "AP Biology",
@@ -988,7 +988,7 @@
           "title": "EK Quiz 2, then Unit 4 review",
           "kind": "topic",
           "skill": "1.A",
-          "notes": "EK Quiz 2 (4.4-4.6) at the bell, self-scored, then the long practice FRQ begins: the routine and parts A and B. A 47-minute Monday.",
+          "notes": "EK Quiz 2 (4.4-4.6) at the bell, 25 minutes, then AP Classroom practice: the Unit 4 multiple-choice questions, then Progress Check 4. A 47-minute Monday.",
           "link": null,
           "periods": 1,
           "start": "2026-12-07",
@@ -1002,7 +1002,7 @@
           "title": "Unit 4 Review",
           "kind": "topic",
           "skill": "1.A",
-          "notes": "A full Unit 4 review day, in three parts: the long practice FRQ from Monday finishes (parts C and D; each part written alone, four parts agreed at the table on the verdict sheet, each checked against its guideline), then a short graph and math set, then the study guide checklist and its practice questions. Progress Check 4 is take-home, due before the test.",
+          "notes": "A full Unit 4 review day, in two parts: the whole long practice FRQ, parts A to D (each part written alone, four parts agreed at the table on the verdict sheet, each checked against its guideline), then the study guide checklist and its practice page on Chromebooks, finished at home. Progress Check 4 is take-home practice, not a grade, due before the test.",
           "link": null,
           "periods": 1,
           "start": "2026-12-08",
@@ -1016,7 +1016,7 @@
           "title": "Unit 4 Assessment",
           "kind": "assessment",
           "skill": null,
-          "notes": "Two days: multiple choice on day one, free response on day two. Progress Check 4 is take-home, due before day one.",
+          "notes": "Two days, 55 minutes each: free response on day one, multiple choice on day two. Progress Check 4 is take-home practice, due before the multiple-choice day.",
           "link": null,
           "periods": 2,
           "start": "2026-12-09",
