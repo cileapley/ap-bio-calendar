@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08 08:33",
+  "generated": "2026-12-09 11:47",
   "source": "calendar.yaml",
   "course": {
     "title": "AP Biology",
@@ -1070,7 +1070,7 @@
           "title": "Semester 1 final: free response, Units 0 to 4",
           "kind": "assessment",
           "skill": null,
-          "notes": "The free-response half of the final exam, in class. It covers Units 0 to 4.",
+          "notes": "The free-response half of the final exam, in class: 57 minutes, in every period. It covers Units 0 to 4.",
           "link": null,
           "periods": 1,
           "start": "2026-12-15",
@@ -1091,11 +1091,11 @@
       "periods": 3,
       "entries": [
         {
-          "id": null,
+          "id": "S1.FINALS",
           "title": "Semester 1 final: multiple choice, then retakes",
           "kind": "assessment",
           "skill": null,
-          "notes": "The first half of your class block is the multiple-choice half of the final exam. The second half is for retakes.",
+          "notes": "Your class has one two-hour finals block: period 1 on Wed 12/16, periods 3 and 5 on Thu 12/17. The first hour is the multiple-choice half of the final. The second hour is for a unit retake, or for the free-response half if you missed it.",
           "link": null,
           "periods": 3,
           "start": "2026-12-16",
