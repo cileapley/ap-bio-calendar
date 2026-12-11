@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09 11:47",
+  "generated": "2026-12-11 10:08",
   "source": "calendar.yaml",
   "course": {
     "title": "AP Biology",
@@ -140,7 +140,7 @@
     "review_periods": 11,
     "conversion_factor": 0.83,
     "labs_additive": true,
-    "published_entries": 104
+    "published_entries": 111
   },
   "blocks": [
     {
@@ -1109,26 +1109,149 @@
       ]
     },
     {
-      "id": "unit-5-return",
-      "unit": 5,
-      "title": "Heredity (after the break)",
+      "id": "january-review",
+      "unit": null,
+      "title": "Units 0 to 4 Review",
       "weight": null,
       "start": "2027-01-04",
-      "end": "2027-01-11",
-      "periods": 6,
+      "end": "2027-01-06",
+      "periods": 3,
       "entries": [
         {
-          "id": "5.RETURN",
-          "title": "Unit 5 return: review of 5.1 to 5.3",
-          "kind": "topic",
+          "id": "S2.REV1",
+          "title": "Semester 2 opens: review of Units 0 and 1",
+          "kind": "review",
           "skill": "1.A",
-          "notes": "The review day back from the break: meiosis, the Sordaria lab and Mendelian crosses, then chi-square on cross data, before the rest of the unit.",
+          "notes": "Ungraded review of Unit 0 (investigations and data) and Unit 1 (chemistry of life). A 47-minute Monday.",
           "link": null,
           "periods": 1,
           "start": "2027-01-04",
           "end": "2027-01-04",
           "dates": [
             "2027-01-04"
+          ]
+        },
+        {
+          "id": "S2.REV2",
+          "title": "Review of Units 2 and 3",
+          "kind": "review",
+          "skill": "1.A",
+          "notes": "Ungraded review of Unit 2 (cells, membranes, transport) and Unit 3 (cellular energetics).",
+          "link": null,
+          "periods": 1,
+          "start": "2027-01-05",
+          "end": "2027-01-05",
+          "dates": [
+            "2027-01-05"
+          ]
+        },
+        {
+          "id": "S2.REV3",
+          "title": "Review of Unit 4, then across the units",
+          "kind": "review",
+          "skill": "1.A",
+          "notes": "Ungraded review of Unit 4 (cell communication and the cell cycle), then a free-response question that crosses the units.",
+          "link": null,
+          "periods": 1,
+          "start": "2027-01-06",
+          "end": "2027-01-06",
+          "dates": [
+            "2027-01-06"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-5-return",
+      "unit": 5,
+      "title": "Heredity (after the break)",
+      "weight": null,
+      "start": "2027-01-07",
+      "end": "2027-01-21",
+      "periods": 10,
+      "entries": [
+        {
+          "id": "5.1",
+          "title": "Meiosis",
+          "kind": "topic",
+          "skill": "1.B, 3.A",
+          "notes": "First ten minutes: self-score the Unit 4 free response together, the teacher walking the scoring guideline (grill 2026-11-09 Q7). Nothing in Unit 5 has been taught before this day.",
+          "link": null,
+          "periods": 1,
+          "start": "2027-01-07",
+          "end": "2027-01-07",
+          "dates": [
+            "2027-01-07"
+          ]
+        },
+        {
+          "id": "5.2",
+          "title": "Meiosis and Variety",
+          "kind": "topic",
+          "skill": "1.B, 3.A",
+          "notes": "Meiosis and genetic diversity.",
+          "link": null,
+          "periods": 1,
+          "start": "2027-01-08",
+          "end": "2027-01-08",
+          "dates": [
+            "2027-01-08"
+          ]
+        },
+        {
+          "id": "INV-7B",
+          "title": "Crossing Over and Mistakes",
+          "kind": "topic",
+          "skill": "1.B, 3.A",
+          "notes": "Investigation 7, part 2, as a dry data day: count asci from supplied images and counts, estimate crossing over, and meet nondisjunction. A 47-minute Monday. The wet lab with slides waits until after the AP exam.",
+          "link": null,
+          "periods": 1,
+          "start": "2027-01-11",
+          "end": "2027-01-11",
+          "dates": [
+            "2027-01-11"
+          ]
+        },
+        {
+          "id": "5.3",
+          "title": "Mendelian Crosses",
+          "kind": "topic",
+          "skill": "5.C, 6.E",
+          "notes": "Mendelian genetics, day 1.",
+          "link": null,
+          "periods": 1,
+          "start": "2027-01-12",
+          "end": "2027-01-12",
+          "dates": [
+            "2027-01-12"
+          ]
+        },
+        {
+          "id": "5.3-CHI",
+          "title": "Chi-square on Cross Data",
+          "kind": "topic",
+          "skill": "5.C, 6.E",
+          "notes": "Mendelian genetics, day 2: chi-square on cross data.",
+          "link": null,
+          "periods": 1,
+          "start": "2027-01-13",
+          "end": "2027-01-13",
+          "dates": [
+            "2027-01-13"
+          ]
+        },
+        {
+          "id": "5.EK1",
+          "title": "EK Quiz 1: meiosis, crossing over and Mendelian crosses",
+          "kind": "topic",
+          "skill": "1.A",
+          "notes": "EK Quiz 1 (5.1-5.3) at the bell, self-scored. The preview goes home the class before.",
+          "link": null,
+          "periods": 1,
+          "start": "2027-01-14",
+          "end": "2027-01-14",
+          "dates": [
+            "2027-01-14"
           ]
         },
         {
@@ -1139,10 +1262,10 @@
           "notes": null,
           "link": null,
           "periods": 1,
-          "start": "2027-01-05",
-          "end": "2027-01-05",
+          "start": "2027-01-15",
+          "end": "2027-01-15",
           "dates": [
-            "2027-01-05"
+            "2027-01-15"
           ]
         },
         {
@@ -1153,10 +1276,10 @@
           "notes": "Practice on non-Mendelian crosses, then case studies of how the environment changes a phenotype.",
           "link": null,
           "periods": 1,
-          "start": "2027-01-06",
-          "end": "2027-01-06",
+          "start": "2027-01-19",
+          "end": "2027-01-19",
           "dates": [
-            "2027-01-06"
+            "2027-01-19"
           ]
         },
         {
@@ -1167,10 +1290,10 @@
           "notes": "EK Quiz 2 (5.4-5.5) at the bell, self-scored, then a long practice FRQ across the whole unit, worked together at the front of the room. Progress Check 5 is take-home, due before the test.",
           "link": null,
           "periods": 1,
-          "start": "2027-01-07",
-          "end": "2027-01-07",
+          "start": "2027-01-20",
+          "end": "2027-01-20",
           "dates": [
-            "2027-01-07"
+            "2027-01-20"
           ]
         },
         {
@@ -1178,14 +1301,13 @@
           "title": "Unit 5 Assessment",
           "kind": "assessment",
           "skill": null,
-          "notes": "Two days: free response on day one, multiple choice on day two. Progress Check 5 is take-home, due before day one.",
+          "notes": "One day: free response and multiple choice in the same period, both forms shortened to fit. Progress Check 5 is take-home, due before the test.",
           "link": null,
-          "periods": 2,
-          "start": "2027-01-08",
-          "end": "2027-01-11",
+          "periods": 1,
+          "start": "2027-01-21",
+          "end": "2027-01-21",
           "dates": [
-            "2027-01-08",
-            "2027-01-11"
+            "2027-01-21"
           ]
         }
       ]
@@ -1198,36 +1320,22 @@
         12,
         16
       ],
-      "start": "2027-01-12",
-      "end": "2027-02-10",
-      "periods": 19,
+      "start": "2027-01-25",
+      "end": "2027-02-18",
+      "periods": 17,
       "entries": [
-        {
-          "id": "EK.RESIT-S2",
-          "title": "EK quiz re-sit — semester 2 (Units 0–5, fresh grade)",
-          "kind": "assessment",
-          "skill": null,
-          "notes": "Mandatory for everyone. One 20-question online sitting covering Units 0 to 5: two questions from each fall EK quiz, one taken from that quiz's preview paper (you already have it) and one new. A separate Canvas grade from the fall quizzes.",
-          "link": null,
-          "periods": 1,
-          "start": "2027-01-12",
-          "end": "2027-01-12",
-          "dates": [
-            "2027-01-12"
-          ]
-        },
         {
           "id": "6.1",
           "title": "DNA and RNA Structure",
           "kind": "topic",
           "skill": "1.C",
-          "notes": null,
+          "notes": "Starts with the semester 2 EK quiz re-sit (EK.RESIT-S2), mandatory for everyone: one 20-question online sitting covering Units 0 to 5, two questions from each fall EK quiz, one taken from that quiz's preview paper (you already have it) and one new. A separate Canvas grade from the fall quizzes. The rest of the period is DNA and RNA structure.",
           "link": null,
           "periods": 1,
-          "start": "2027-01-13",
-          "end": "2027-01-13",
+          "start": "2027-01-25",
+          "end": "2027-01-25",
           "dates": [
-            "2027-01-13"
+            "2027-01-25"
           ]
         },
         {
@@ -1238,11 +1346,11 @@
           "notes": null,
           "link": null,
           "periods": 2,
-          "start": "2027-01-14",
-          "end": "2027-01-15",
+          "start": "2027-01-26",
+          "end": "2027-01-27",
           "dates": [
-            "2027-01-14",
-            "2027-01-15"
+            "2027-01-26",
+            "2027-01-27"
           ]
         },
         {
@@ -1253,11 +1361,11 @@
           "notes": null,
           "link": null,
           "periods": 2,
-          "start": "2027-01-19",
-          "end": "2027-01-20",
+          "start": "2027-01-28",
+          "end": "2027-01-29",
           "dates": [
-            "2027-01-19",
-            "2027-01-20"
+            "2027-01-28",
+            "2027-01-29"
           ]
         },
         {
@@ -1267,13 +1375,12 @@
           "skill": "2.D, 6.E",
           "notes": null,
           "link": null,
-          "periods": 3,
-          "start": "2027-01-21",
-          "end": "2027-01-26",
+          "periods": 2,
+          "start": "2027-02-01",
+          "end": "2027-02-02",
           "dates": [
-            "2027-01-21",
-            "2027-01-25",
-            "2027-01-26"
+            "2027-02-01",
+            "2027-02-02"
           ]
         },
         {
@@ -1284,11 +1391,11 @@
           "notes": null,
           "link": null,
           "periods": 2,
-          "start": "2027-01-27",
-          "end": "2027-01-28",
+          "start": "2027-02-03",
+          "end": "2027-02-04",
           "dates": [
-            "2027-01-27",
-            "2027-01-28"
+            "2027-02-03",
+            "2027-02-04"
           ]
         },
         {
@@ -1299,10 +1406,10 @@
           "notes": null,
           "link": null,
           "periods": 1,
-          "start": "2027-01-29",
-          "end": "2027-01-29",
+          "start": "2027-02-05",
+          "end": "2027-02-05",
           "dates": [
-            "2027-01-29"
+            "2027-02-05"
           ]
         },
         {
@@ -1313,10 +1420,10 @@
           "notes": null,
           "link": null,
           "periods": 1,
-          "start": "2027-02-01",
-          "end": "2027-02-01",
+          "start": "2027-02-09",
+          "end": "2027-02-09",
           "dates": [
-            "2027-02-01"
+            "2027-02-09"
           ]
         },
         {
@@ -1327,11 +1434,11 @@
           "notes": null,
           "link": null,
           "periods": 2,
-          "start": "2027-02-02",
-          "end": "2027-02-03",
+          "start": "2027-02-10",
+          "end": "2027-02-11",
           "dates": [
-            "2027-02-02",
-            "2027-02-03"
+            "2027-02-10",
+            "2027-02-11"
           ]
         },
         {
@@ -1342,11 +1449,11 @@
           "notes": "Big Idea 3: Information Storage and Transmission.",
           "link": null,
           "periods": 2,
-          "start": "2027-02-04",
-          "end": "2027-02-05",
+          "start": "2027-02-12",
+          "end": "2027-02-16",
           "dates": [
-            "2027-02-04",
-            "2027-02-05"
+            "2027-02-12",
+            "2027-02-16"
           ]
         },
         {
@@ -1357,11 +1464,11 @@
           "notes": "Two days: multiple choice, then free response. Progress Check 6 is take-home, due before day one.",
           "link": null,
           "periods": 2,
-          "start": "2027-02-09",
-          "end": "2027-02-10",
+          "start": "2027-02-17",
+          "end": "2027-02-18",
           "dates": [
-            "2027-02-09",
-            "2027-02-10"
+            "2027-02-17",
+            "2027-02-18"
           ]
         }
       ]
@@ -1374,9 +1481,9 @@
         13,
         20
       ],
-      "start": "2027-02-11",
-      "end": "2027-03-11",
-      "periods": 20,
+      "start": "2027-02-19",
+      "end": "2027-03-17",
+      "periods": 19,
       "entries": [
         {
           "id": "7.1+7.2",
@@ -1386,11 +1493,11 @@
           "notes": null,
           "link": null,
           "periods": 2,
-          "start": "2027-02-11",
-          "end": "2027-02-12",
+          "start": "2027-02-19",
+          "end": "2027-02-22",
           "dates": [
-            "2027-02-11",
-            "2027-02-12"
+            "2027-02-19",
+            "2027-02-22"
           ]
         },
         {
@@ -1401,10 +1508,10 @@
           "notes": null,
           "link": null,
           "periods": 1,
-          "start": "2027-02-16",
-          "end": "2027-02-16",
+          "start": "2027-02-23",
+          "end": "2027-02-23",
           "dates": [
-            "2027-02-16"
+            "2027-02-23"
           ]
         },
         {
@@ -1415,10 +1522,10 @@
           "notes": null,
           "link": null,
           "periods": 1,
-          "start": "2027-02-17",
-          "end": "2027-02-17",
+          "start": "2027-02-24",
+          "end": "2027-02-24",
           "dates": [
-            "2027-02-17"
+            "2027-02-24"
           ]
         },
         {
@@ -1429,12 +1536,12 @@
           "notes": null,
           "link": null,
           "periods": 3,
-          "start": "2027-02-18",
-          "end": "2027-02-22",
+          "start": "2027-02-25",
+          "end": "2027-03-01",
           "dates": [
-            "2027-02-18",
-            "2027-02-19",
-            "2027-02-22"
+            "2027-02-25",
+            "2027-02-26",
+            "2027-03-01"
           ]
         },
         {
@@ -1445,11 +1552,11 @@
           "notes": "Big Idea 1: Evolution.",
           "link": null,
           "periods": 2,
-          "start": "2027-02-23",
-          "end": "2027-02-24",
+          "start": "2027-03-02",
+          "end": "2027-03-03",
           "dates": [
-            "2027-02-23",
-            "2027-02-24"
+            "2027-03-02",
+            "2027-03-03"
           ]
         },
         {
@@ -1460,10 +1567,10 @@
           "notes": null,
           "link": null,
           "periods": 1,
-          "start": "2027-02-25",
-          "end": "2027-02-25",
+          "start": "2027-03-04",
+          "end": "2027-03-04",
           "dates": [
-            "2027-02-25"
+            "2027-03-04"
           ]
         },
         {
@@ -1474,10 +1581,10 @@
           "notes": null,
           "link": null,
           "periods": 1,
-          "start": "2027-02-26",
-          "end": "2027-02-26",
+          "start": "2027-03-05",
+          "end": "2027-03-05",
           "dates": [
-            "2027-02-26"
+            "2027-03-05"
           ]
         },
         {
@@ -1487,13 +1594,12 @@
           "skill": "2.D",
           "notes": null,
           "link": null,
-          "periods": 3,
-          "start": "2027-03-01",
-          "end": "2027-03-03",
+          "periods": 2,
+          "start": "2027-03-08",
+          "end": "2027-03-09",
           "dates": [
-            "2027-03-01",
-            "2027-03-02",
-            "2027-03-03"
+            "2027-03-08",
+            "2027-03-09"
           ]
         },
         {
@@ -1504,11 +1610,11 @@
           "notes": "Big Idea 1: Evolution. Computer-based, no consumables.",
           "link": null,
           "periods": 2,
-          "start": "2027-03-04",
-          "end": "2027-03-05",
+          "start": "2027-03-10",
+          "end": "2027-03-11",
           "dates": [
-            "2027-03-04",
-            "2027-03-05"
+            "2027-03-10",
+            "2027-03-11"
           ]
         },
         {
@@ -1519,10 +1625,10 @@
           "notes": null,
           "link": null,
           "periods": 1,
-          "start": "2027-03-08",
-          "end": "2027-03-08",
+          "start": "2027-03-12",
+          "end": "2027-03-12",
           "dates": [
-            "2027-03-08"
+            "2027-03-12"
           ]
         },
         {
@@ -1533,10 +1639,10 @@
           "notes": null,
           "link": null,
           "periods": 1,
-          "start": "2027-03-09",
-          "end": "2027-03-09",
+          "start": "2027-03-15",
+          "end": "2027-03-15",
           "dates": [
-            "2027-03-09"
+            "2027-03-15"
           ]
         },
         {
@@ -1547,11 +1653,11 @@
           "notes": "Two days: multiple choice, then free response. Progress Check 7 is take-home, due before day one.",
           "link": null,
           "periods": 2,
-          "start": "2027-03-10",
-          "end": "2027-03-11",
+          "start": "2027-03-16",
+          "end": "2027-03-17",
           "dates": [
-            "2027-03-10",
-            "2027-03-11"
+            "2027-03-16",
+            "2027-03-17"
           ]
         }
       ]
@@ -1564,9 +1670,9 @@
         10,
         15
       ],
-      "start": "2027-03-12",
-      "end": "2027-04-14",
-      "periods": 18,
+      "start": "2027-03-18",
+      "end": "2027-04-19",
+      "periods": 17,
       "entries": [
         {
           "id": "8.1",
@@ -1576,10 +1682,10 @@
           "notes": null,
           "link": null,
           "periods": 1,
-          "start": "2027-03-12",
-          "end": "2027-03-12",
+          "start": "2027-03-18",
+          "end": "2027-03-18",
           "dates": [
-            "2027-03-12"
+            "2027-03-18"
           ]
         },
         {
@@ -1590,10 +1696,10 @@
           "notes": "Big Idea 4: System Interactions.",
           "link": null,
           "periods": 1,
-          "start": "2027-03-15",
-          "end": "2027-03-15",
+          "start": "2027-03-19",
+          "end": "2027-03-19",
           "dates": [
-            "2027-03-15"
+            "2027-03-19"
           ]
         },
         {
@@ -1603,14 +1709,13 @@
           "skill": "6.D",
           "notes": "Biogeochemical cycles were added here in the 2025 CED.",
           "link": null,
-          "periods": 4,
-          "start": "2027-03-16",
-          "end": "2027-03-19",
+          "periods": 3,
+          "start": "2027-03-30",
+          "end": "2027-04-01",
           "dates": [
-            "2027-03-16",
-            "2027-03-17",
-            "2027-03-18",
-            "2027-03-19"
+            "2027-03-30",
+            "2027-03-31",
+            "2027-04-01"
           ]
         },
         {
@@ -1621,11 +1726,11 @@
           "notes": null,
           "link": null,
           "periods": 2,
-          "start": "2027-03-30",
-          "end": "2027-03-31",
+          "start": "2027-04-02",
+          "end": "2027-04-05",
           "dates": [
-            "2027-03-30",
-            "2027-03-31"
+            "2027-04-02",
+            "2027-04-05"
           ]
         },
         {
@@ -1636,11 +1741,11 @@
           "notes": null,
           "link": null,
           "periods": 2,
-          "start": "2027-04-01",
-          "end": "2027-04-02",
+          "start": "2027-04-06",
+          "end": "2027-04-07",
           "dates": [
-            "2027-04-01",
-            "2027-04-02"
+            "2027-04-06",
+            "2027-04-07"
           ]
         },
         {
@@ -1651,12 +1756,12 @@
           "notes": null,
           "link": null,
           "periods": 3,
-          "start": "2027-04-05",
-          "end": "2027-04-07",
+          "start": "2027-04-08",
+          "end": "2027-04-12",
           "dates": [
-            "2027-04-05",
-            "2027-04-06",
-            "2027-04-07"
+            "2027-04-08",
+            "2027-04-09",
+            "2027-04-12"
           ]
         },
         {
@@ -1667,11 +1772,11 @@
           "notes": null,
           "link": null,
           "periods": 2,
-          "start": "2027-04-08",
-          "end": "2027-04-09",
+          "start": "2027-04-13",
+          "end": "2027-04-14",
           "dates": [
-            "2027-04-08",
-            "2027-04-09"
+            "2027-04-13",
+            "2027-04-14"
           ]
         },
         {
@@ -1682,10 +1787,10 @@
           "notes": null,
           "link": null,
           "periods": 1,
-          "start": "2027-04-12",
-          "end": "2027-04-12",
+          "start": "2027-04-15",
+          "end": "2027-04-15",
           "dates": [
-            "2027-04-12"
+            "2027-04-15"
           ]
         },
         {
@@ -1696,11 +1801,11 @@
           "notes": "Two days: multiple choice, then free response. Progress Check 8 is take-home, due before day one.",
           "link": null,
           "periods": 2,
-          "start": "2027-04-13",
-          "end": "2027-04-14",
+          "start": "2027-04-16",
+          "end": "2027-04-19",
           "dates": [
-            "2027-04-13",
-            "2027-04-14"
+            "2027-04-16",
+            "2027-04-19"
           ]
         }
       ]
@@ -1710,9 +1815,9 @@
       "unit": null,
       "title": "AP Exam Review",
       "weight": null,
-      "start": "2027-04-15",
+      "start": "2027-04-20",
       "end": "2027-04-30",
-      "periods": 12,
+      "periods": 9,
       "entries": [
         {
           "id": "EK.RESIT-REVIEW",
@@ -1722,10 +1827,10 @@
           "notes": "Mandatory for everyone. One online sitting covering every unit: two questions from each EK quiz of the year, one taken from that quiz's preview paper and one new. A separate Canvas grade. The results steer the review days that follow.",
           "link": null,
           "periods": 1,
-          "start": "2027-04-15",
-          "end": "2027-04-15",
+          "start": "2027-04-20",
+          "end": "2027-04-20",
           "dates": [
-            "2027-04-15"
+            "2027-04-20"
           ]
         },
         {
@@ -1735,13 +1840,10 @@
           "skill": null,
           "notes": null,
           "link": null,
-          "periods": 11,
-          "start": "2027-04-16",
+          "periods": 8,
+          "start": "2027-04-21",
           "end": "2027-04-30",
           "dates": [
-            "2027-04-16",
-            "2027-04-19",
-            "2027-04-20",
             "2027-04-21",
             "2027-04-22",
             "2027-04-23",
