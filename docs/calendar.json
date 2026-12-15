@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11 10:08",
+  "generated": "2026-12-15 10:28",
   "source": "calendar.yaml",
   "course": {
     "title": "AP Biology",
@@ -1070,7 +1070,7 @@
           "title": "Semester 1 final: free response, Units 0 to 4",
           "kind": "assessment",
           "skill": null,
-          "notes": "The free-response half of the final exam, in class: 57 minutes, in every period. It covers Units 0 to 4.",
+          "notes": "The free-response half of the final exam, in class: 55 minutes, in every period. It covers Units 0 to 4.",
           "link": null,
           "periods": 1,
           "start": "2026-12-15",
